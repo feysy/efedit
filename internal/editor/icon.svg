@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <rect x="25" y="25" width="50" height="50" rx="8" fill="#3498db" />
+  <line x1="35" y1="25" x2="35" y2="75" stroke="#2980b9" stroke-width="2" />
+  <line x1="35" y1="38" x2="70" y2="38" stroke="#2980b9" stroke-width="2" />
+  <line x1="35" y1="50" x2="70" y2="50" stroke="#2980b9" stroke-width="2" />
+  <line x1="35" y1="62" x2="70" y2="62" stroke="#2980b9" stroke-width="2" />
+
+  <!-- Pencil body -->
+  <polygon points="68,22 78,32 53,57 43,47" fill="#ecf0f1" />
+  <!-- Pencil tip -->
+  <polygon points="53,57 43,47 40,60" fill="#bdc3c7" />
+</svg>
